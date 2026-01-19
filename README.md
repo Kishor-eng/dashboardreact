@@ -1,64 +1,94 @@
+React & TypeScript Dashboard
 
-# React & TypeScript Dashboard
+This project is a React & TypeScript dashboard created as a learning and demonstration project.
+The main goal is to bring together React, Material UI, and Recharts to understand how analytics dashboards work and to build a strong foundation for more advanced and scalable applications in the future.
 
-![Dashboard Mockup](https://gcdnb.pbrd.co/images/hWFN0SFxBBH1.png)
+🚀 Project Goals
+1. Modular Structure
 
-This project is a simple test project using React and TypeScript. My main goal is to bring technologies like React, Material-UI and Recharts together to show how it works and to build a foundation for bigger and more complex projects in the future.
+The project follows a modular and scalable structure, making it suitable for:
 
-## Özellikler
+Analytics dashboards
 
-- **Data Grid**: The data grid created using [Material-UI](https://material-ui.com/) allows you to easily visualize and organize your data.
-- **Graphics**: [Recharts](http://recharts.org/) powered charts offer a visually effective way to understand and monitor your data.
-- **TypeScript Support**: The project is written in TypeScript and will help you make your code more secure.
+Admin panels
 
-## Demo
+Blogs and portfolio websites
 
-Demo available on this [page](https://react-dashboard-batukaraman.netlify.app).
+E-commerce dashboards
 
-## Goals
+Each module is designed to be reusable and extendable based on business needs.
 
-1. **Modular Structure**: The project offers a modular foundation for blog sites, e-commerce platforms and other similar web applications. Each module is designed to meet different business requirements and can be easily integrated.
+2. Backend Integration (Future Scope)
 
-2. **Backend Infrastructure**: In the future, this frontend project will be integrated with a backend infrastructure. In this way, users will be able to easily use all the backend functions required for web applications such as database management, user authentication and server-based operations.
+This is currently a frontend-focused project.
+In future versions, it will be integrated with a backend to support:
 
-3. **Comprehensive Solution**: The project provides an adaptable and extensible solution for a wide range of web application types. It can be used for blogs, e-commerce sites, personal portfolios and more.
+Authentication & authorization
 
-## Quick start
+Database connectivity
 
-1. Clone this project on your computer:
-```
-git clone https://github.com/batukaraman/react-dashboard.git
-```
+API-based data handling
 
-2. Go to the project directory:
-```bash
-cd react-dashboard
-```
+Server-side operations
 
-3. Install dependencies:
-```
+3. Adaptable & Extensible
+
+The dashboard is designed to work as a base template for:
+
+Business Intelligence (BI) dashboards
+
+Data analytics applications
+
+Personal and professional portfolio projects
+
+⚡ Quick Start
+1. Clone the repository
+git clone https://github.com/Kishor-eng/dashboardreact.git
+
+2. Navigate to the project folder
+cd dashboardreact
+
+3. Install dependencies
 npm install
-```
 
-4. Start the project:
-```
+4. Run the project
 npm start
-```
-
-The project should now be up and running at http://localhost:3000.
-
-## Technology Stack
-- TypeScript
-- Material UI
-- Recharts
-
-## Contact
-
-If you have questions or feedback, please contact [batuhankaraman0@hotmail.com](mailto:batuhankaraman0@hotmail.com).
-
-## License
-
-Licensed under [MIT](LICENSE).
 
 
-> This project may only be created as a test project and I plan to add more features and improvements in the future. Star this repository to stay tuned and don't miss updates!
+The application will run at:
+👉 http://localhost:3000
+
+🧰 Technology Stack
+
+React
+
+TypeScript
+
+Material UI
+
+Recharts
+
+📌 Screenshot Location
+
+The dashboard screenshot is stored locally in:
+
+![Dashboard Mockup](public/dashboard.png)
+
+This image is used in the README and also serves as a visual reference for the UI layout.
+
+📬 Contact
+
+If you have any questions, feedback, or suggestions:
+
+📧 Email: kishorkumarrani1999@gmail.com
+
+📄 License
+
+This project is licensed under the MIT License.
+See the LICENSE
+ file for details.
+
+⭐ Note:
+This project is currently a test and learning project.
+More features, improvements, and data-analytics capabilities will be added in future updates.
+If you find this useful, consider starring ⭐ the repository to follow progress.

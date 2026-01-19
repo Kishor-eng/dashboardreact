@@ -3,8 +3,8 @@ import "./footer.scss";
 const Footer = () => {
   return (
     <div className="footer">
-      <span>lamadmin</span>
-      <span>© lama Dev admin Dashboard</span>
+      <span>Company</span>
+      <span>© Company admin Dashboard</span>
     </div>
   );
 };
